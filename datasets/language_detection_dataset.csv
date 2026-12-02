@@ -1,0 +1,126 @@
+﻿id,text,language_label,script,split,source
+LANG00042,मुझे हिंदी में जवाब चाहिए please,Hindi,native_script,test,synthetic_educational_example
+LANG00098,નેચરલ લેંગ્વેજ પ્રોસેસિંગ શું છે today,Gujarati,native_script,train,synthetic_educational_example
+LANG00019,I want to improve my speaking skills for my project,English,latin,train,synthetic_educational_example
+LANG00090,શું તમે મને મદદ કરી શકો help me,Gujarati,native_script,train,synthetic_educational_example
+LANG00112,Aa topic simple ga samjhao please,CodeMixed,latin_mixed,train,synthetic_educational_example
+LANG00092,મારે ગુજરાતીમાં જવાબ જોઈએ please,Gujarati,native_script,test,synthetic_educational_example
+LANG00102,Naku tomorrow exam undi please,CodeMixed,latin_mixed,train,synthetic_educational_example
+LANG00004,I have an exam tomorrow for my project,English,latin,train,synthetic_educational_example
+LANG00051,నాకు రేపు పరీక్ష ఉంది,Telugu,native_script,train,synthetic_educational_example
+LANG00012,Can you help me with Python please,English,latin,train,synthetic_educational_example
+LANG00016,I want to improve my speaking skills,English,latin,test,synthetic_educational_example
+LANG00064,మీరు నాకు సహాయం చేయగలరా for my project,Telugu,native_script,train,synthetic_educational_example
+LANG00109,Mujhe Python explain cheyyi for my project,CodeMixed,latin_mixed,train,synthetic_educational_example
+LANG00056,దయచేసి మెషిన్ లెర్నింగ్ వివరించండి,Telugu,native_script,train,synthetic_educational_example
+LANG00017,I want to improve my speaking skills please,English,latin,train,synthetic_educational_example
+LANG00047,प्राकृतिक भाषा प्रसंस्करण क्या है please,Hindi,native_script,test,synthetic_educational_example
+LANG00014,Can you help me with Python for my project,English,latin,train,synthetic_educational_example
+LANG00091,મારે ગુજરાતીમાં જવાબ જોઈએ,Gujarati,native_script,train,synthetic_educational_example
+LANG00075,సహజ భాషా ప్రాసెసింగ్ అంటే ఏమిటి help me,Telugu,native_script,train,synthetic_educational_example
+LANG00110,Mujhe Python explain cheyyi help me,CodeMixed,latin_mixed,train,synthetic_educational_example
+LANG00024,What is natural language processing for my project,English,latin,test,synthetic_educational_example
+LANG00029,मुझे कल परीक्षा देनी है for my project,Hindi,native_script,train,synthetic_educational_example
+LANG00007,Please explain machine learning please,English,latin,train,synthetic_educational_example
+LANG00040,क्या आप मेरी मदद कर सकते हैं help me,Hindi,native_script,train,synthetic_educational_example
+LANG00013,Can you help me with Python today,English,latin,train,synthetic_educational_example
+LANG00038,क्या आप मेरी मदद कर सकते हैं today,Hindi,native_script,test,synthetic_educational_example
+LANG00125,Hindi lo answer cheppu please help me,CodeMixed,latin_mixed,train,synthetic_educational_example
+LANG00033,कृपया मशीन लर्निंग समझाइए today,Hindi,native_script,train,synthetic_educational_example
+LANG00076,મારે કાલે પરીક્ષા છે,Gujarati,native_script,train,synthetic_educational_example
+LANG00045,मुझे हिंदी में जवाब चाहिए help me,Hindi,native_script,train,synthetic_educational_example
+LANG00005,I have an exam tomorrow help me,English,latin,test,synthetic_educational_example
+LANG00046,प्राकृतिक भाषा प्रसंस्करण क्या है,Hindi,native_script,train,synthetic_educational_example
+LANG00006,Please explain machine learning,English,latin,train,synthetic_educational_example
+LANG00094,મારે ગુજરાતીમાં જવાબ જોઈએ for my project,Gujarati,native_script,train,synthetic_educational_example
+LANG00087,શું તમે મને મદદ કરી શકો please,Gujarati,native_script,train,synthetic_educational_example
+LANG00044,मुझे हिंदी में जवाब चाहिए for my project,Hindi,native_script,test,synthetic_educational_example
+LANG00052,నాకు రేపు పరీక్ష ఉంది please,Telugu,native_script,train,synthetic_educational_example
+LANG00078,મારે કાલે પરીક્ષા છે today,Gujarati,native_script,train,synthetic_educational_example
+LANG00100,નેચરલ લેંગ્વેજ પ્રોસેસિંગ શું છે help me,Gujarati,native_script,train,synthetic_educational_example
+LANG00085,કૃપા કરીને મશીન લર્નિંગ સમજાવો help me,Gujarati,native_script,train,synthetic_educational_example
+LANG00026,मुझे कल परीक्षा देनी है,Hindi,native_script,test,synthetic_educational_example
+LANG00022,What is natural language processing please,English,latin,train,synthetic_educational_example
+LANG00059,దయచేసి మెషిన్ లెర్నింగ్ వివరించండి for my project,Telugu,native_script,train,synthetic_educational_example
+LANG00002,I have an exam tomorrow please,English,latin,train,synthetic_educational_example
+LANG00073,సహజ భాషా ప్రాసెసింగ్ అంటే ఏమిటి today,Telugu,native_script,train,synthetic_educational_example
+LANG00117,Mare study plan joiye please,CodeMixed,latin_mixed,test,synthetic_educational_example
+LANG00084,કૃપા કરીને મશીન લર્નિંગ સમજાવો for my project,Gujarati,native_script,train,synthetic_educational_example
+LANG00122,Hindi lo answer cheppu please please,CodeMixed,latin_mixed,train,synthetic_educational_example
+LANG00101,Naku tomorrow exam undi,CodeMixed,latin_mixed,train,synthetic_educational_example
+LANG00015,Can you help me with Python help me,English,latin,train,synthetic_educational_example
+LANG00039,क्या आप मेरी मदद कर सकते हैं for my project,Hindi,native_script,test,synthetic_educational_example
+LANG00104,Naku tomorrow exam undi for my project,CodeMixed,latin_mixed,train,synthetic_educational_example
+LANG00113,Aa topic simple ga samjhao today,CodeMixed,latin_mixed,train,synthetic_educational_example
+LANG00048,प्राकृतिक भाषा प्रसंस्करण क्या है today,Hindi,native_script,train,synthetic_educational_example
+LANG00089,શું તમે મને મદદ કરી શકો for my project,Gujarati,native_script,train,synthetic_educational_example
+LANG00074,సహజ భాషా ప్రాసెసింగ్ అంటే ఏమిటి for my project,Telugu,native_script,test,synthetic_educational_example
+LANG00069,నాకు తెలుగులో సమాధానం కావాలి for my project,Telugu,native_script,train,synthetic_educational_example
+LANG00111,Aa topic simple ga samjhao,CodeMixed,latin_mixed,train,synthetic_educational_example
+LANG00025,What is natural language processing help me,English,latin,train,synthetic_educational_example
+LANG00066,నాకు తెలుగులో సమాధానం కావాలి,Telugu,native_script,train,synthetic_educational_example
+LANG00080,મારે કાલે પરીક્ષા છે help me,Gujarati,native_script,test,synthetic_educational_example
+LANG00023,What is natural language processing today,English,latin,train,synthetic_educational_example
+LANG00114,Aa topic simple ga samjhao for my project,CodeMixed,latin_mixed,train,synthetic_educational_example
+LANG00001,I have an exam tomorrow,English,latin,train,synthetic_educational_example
+LANG00062,మీరు నాకు సహాయం చేయగలరా please,Telugu,native_script,train,synthetic_educational_example
+LANG00049,प्राकृतिक भाषा प्रसंस्करण क्या है for my project,Hindi,native_script,test,synthetic_educational_example
+LANG00003,I have an exam tomorrow today,English,latin,train,synthetic_educational_example
+LANG00106,Mujhe Python explain cheyyi,CodeMixed,latin_mixed,train,synthetic_educational_example
+LANG00121,Hindi lo answer cheppu please,CodeMixed,latin_mixed,train,synthetic_educational_example
+LANG00027,मुझे कल परीक्षा देनी है please,Hindi,native_script,train,synthetic_educational_example
+LANG00008,Please explain machine learning today,English,latin,test,synthetic_educational_example
+LANG00120,Mare study plan joiye help me,CodeMixed,latin_mixed,train,synthetic_educational_example
+LANG00124,Hindi lo answer cheppu please for my project,CodeMixed,latin_mixed,train,synthetic_educational_example
+LANG00123,Hindi lo answer cheppu please today,CodeMixed,latin_mixed,train,synthetic_educational_example
+LANG00088,શું તમે મને મદદ કરી શકો today,Gujarati,native_script,train,synthetic_educational_example
+LANG00053,నాకు రేపు పరీక్ష ఉంది today,Telugu,native_script,test,synthetic_educational_example
+LANG00054,నాకు రేపు పరీక్ష ఉంది for my project,Telugu,native_script,train,synthetic_educational_example
+LANG00009,Please explain machine learning for my project,English,latin,train,synthetic_educational_example
+LANG00028,मुझे कल परीक्षा देनी है today,Hindi,native_script,train,synthetic_educational_example
+LANG00083,કૃપા કરીને મશીન લર્નિંગ સમજાવો today,Gujarati,native_script,train,synthetic_educational_example
+LANG00050,प्राकृतिक भाषा प्रसंस्करण क्या है help me,Hindi,native_script,test,synthetic_educational_example
+LANG00030,मुझे कल परीक्षा देनी है help me,Hindi,native_script,train,synthetic_educational_example
+LANG00020,I want to improve my speaking skills help me,English,latin,train,synthetic_educational_example
+LANG00018,I want to improve my speaking skills today,English,latin,train,synthetic_educational_example
+LANG00011,Can you help me with Python,English,latin,train,synthetic_educational_example
+LANG00070,నాకు తెలుగులో సమాధానం కావాలి help me,Telugu,native_script,test,synthetic_educational_example
+LANG00119,Mare study plan joiye for my project,CodeMixed,latin_mixed,train,synthetic_educational_example
+LANG00043,मुझे हिंदी में जवाब चाहिए today,Hindi,native_script,train,synthetic_educational_example
+LANG00035,कृपया मशीन लर्निंग समझाइए help me,Hindi,native_script,train,synthetic_educational_example
+LANG00095,મારે ગુજરાતીમાં જવાબ જોઈએ help me,Gujarati,native_script,train,synthetic_educational_example
+LANG00037,क्या आप मेरी मदद कर सकते हैं please,Hindi,native_script,test,synthetic_educational_example
+LANG00010,Please explain machine learning help me,English,latin,train,synthetic_educational_example
+LANG00116,Mare study plan joiye,CodeMixed,latin_mixed,train,synthetic_educational_example
+LANG00099,નેચરલ લેંગ્વેજ પ્રોસેસિંગ શું છે for my project,Gujarati,native_script,train,synthetic_educational_example
+LANG00031,कृपया मशीन लर्निंग समझाइए,Hindi,native_script,train,synthetic_educational_example
+LANG00081,કૃપા કરીને મશીન લર્નિંગ સમજાવો,Gujarati,native_script,test,synthetic_educational_example
+LANG00063,మీరు నాకు సహాయం చేయగలరా today,Telugu,native_script,train,synthetic_educational_example
+LANG00067,నాకు తెలుగులో సమాధానం కావాలి please,Telugu,native_script,train,synthetic_educational_example
+LANG00036,क्या आप मेरी मदद कर सकते हैं,Hindi,native_script,train,synthetic_educational_example
+LANG00082,કૃપા કરીને મશીન લર્નિંગ સમજાવો please,Gujarati,native_script,train,synthetic_educational_example
+LANG00032,कृपया मशीन लर्निंग समझाइए please,Hindi,native_script,test,synthetic_educational_example
+LANG00118,Mare study plan joiye today,CodeMixed,latin_mixed,train,synthetic_educational_example
+LANG00034,कृपया मशीन लर्निंग समझाइए for my project,Hindi,native_script,train,synthetic_educational_example
+LANG00108,Mujhe Python explain cheyyi today,CodeMixed,latin_mixed,train,synthetic_educational_example
+LANG00061,మీరు నాకు సహాయం చేయగలరా,Telugu,native_script,train,synthetic_educational_example
+LANG00096,નેચરલ લેંગ્વેજ પ્રોસેસિંગ શું છે,Gujarati,native_script,test,synthetic_educational_example
+LANG00021,What is natural language processing,English,latin,train,synthetic_educational_example
+LANG00058,దయచేసి మెషిన్ లెర్నింగ్ వివరించండి today,Telugu,native_script,train,synthetic_educational_example
+LANG00071,సహజ భాషా ప్రాసెసింగ్ అంటే ఏమిటి,Telugu,native_script,train,synthetic_educational_example
+LANG00107,Mujhe Python explain cheyyi please,CodeMixed,latin_mixed,train,synthetic_educational_example
+LANG00055,నాకు రేపు పరీక్ష ఉంది help me,Telugu,native_script,test,synthetic_educational_example
+LANG00065,మీరు నాకు సహాయం చేయగలరా help me,Telugu,native_script,train,synthetic_educational_example
+LANG00093,મારે ગુજરાતીમાં જવાબ જોઈએ today,Gujarati,native_script,train,synthetic_educational_example
+LANG00105,Naku tomorrow exam undi help me,CodeMixed,latin_mixed,train,synthetic_educational_example
+LANG00079,મારે કાલે પરીક્ષા છે for my project,Gujarati,native_script,train,synthetic_educational_example
+LANG00057,దయచేసి మెషిన్ లెర్నింగ్ వివరించండి please,Telugu,native_script,test,synthetic_educational_example
+LANG00115,Aa topic simple ga samjhao help me,CodeMixed,latin_mixed,train,synthetic_educational_example
+LANG00097,નેચરલ લેંગ્વેજ પ્રોસેસિંગ શું છે please,Gujarati,native_script,train,synthetic_educational_example
+LANG00041,मुझे हिंदी में जवाब चाहिए,Hindi,native_script,train,synthetic_educational_example
+LANG00077,મારે કાલે પરીક્ષા છે please,Gujarati,native_script,train,synthetic_educational_example
+LANG00072,సహజ భాషా ప్రాసెసింగ్ అంటే ఏమిటి please,Telugu,native_script,test,synthetic_educational_example
+LANG00068,నాకు తెలుగులో సమాధానం కావాలి today,Telugu,native_script,train,synthetic_educational_example
+LANG00086,શું તમે મને મદદ કરી શકો,Gujarati,native_script,train,synthetic_educational_example
+LANG00060,దయచేసి మెషిన్ లెర్నింగ్ వివరించండి help me,Telugu,native_script,train,synthetic_educational_example
+LANG00103,Naku tomorrow exam undi today,CodeMixed,latin_mixed,train,synthetic_educational_example

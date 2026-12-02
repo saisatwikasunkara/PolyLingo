@@ -1,0 +1,601 @@
+﻿id,text,intent,language_group,split,source
+INT00537,नई भाषा सीखने के सुझाव दो,general_question,hi,test,synthetic_educational_example
+INT00600,Navi language kem shikhvi in simple words,general_question,mix,train,synthetic_educational_variant
+INT00429,मैं परीक्षा को लेकर तनाव में हूँ,motivation,hi,train,synthetic_educational_example
+INT00425,मेरा आत्मविश्वास बढ़ाने में मदद करो,motivation,hi,train,synthetic_educational_example
+INT00304,"Explain Python lists, in simple words",programming,en,train,synthetic_educational_variant
+INT00466,મારો આત્મવિશ્વાસ વધારવામાં મદદ કરો,motivation,gu,test,synthetic_educational_variant
+INT00131,यह विषय आसान भाषा में समझाओ,study_help,hi,train,synthetic_educational_variant
+INT00213,How do I say thank you in Telugu,translation,en,train,synthetic_educational_example
+INT00477,સારી આદતો કેવી રીતે બનાવું,motivation,gu,train,synthetic_educational_example
+INT00315,"Explain a for loop with an example, for my project",programming,en,train,synthetic_educational_variant
+INT00093,Namaskaram how are you,greeting,mix,test,synthetic_educational_example
+INT00266,આ વાક્યનો તેલુગુ અર્થ જણાવો,translation,gu,train,synthetic_educational_variant
+INT00546,మెషిన్ లెర్నింగ్ అంటే ఏమిటి,general_question,te,train,synthetic_educational_variant
+INT00481,Exam tension undi motivate chey,motivation,mix,train,synthetic_educational_example
+INT00236,फ्रेंड का हिंदी अर्थ क्या है,translation,hi,train,synthetic_educational_variant
+INT00189,Kal test hai please explain simply,study_help,mix,test,synthetic_educational_example
+INT00440,अच्छी आदतें कैसे बनाऊँ,motivation,hi,train,synthetic_educational_variant
+INT00397,Code debug cheyadaniki help kavali,programming,mix,train,synthetic_educational_example
+INT00541,ఆర్టిఫిషియల్ ఇంటెలిజెన్స్ అంటే ఏమిటి,general_question,te,train,synthetic_educational_example
+INT00347,ఈ కోడ్ డీబగ్ చేయడంలో సహాయం చేయి,programming,te,train,synthetic_educational_variant
+INT00596,Chatbot ela work chestundi in simple words,general_question,mix,test,synthetic_educational_variant
+INT00426,मेरा आत्मविश्वास बढ़ाने में मदद करो,motivation,hi,train,synthetic_educational_variant
+INT00326,मेरा कोड डिबग करने में मदद करो,programming,hi,train,synthetic_educational_variant
+INT00482,Exam tension undi motivate chey please,motivation,mix,train,synthetic_educational_variant
+INT00279,આને અંગ્રેજીમાં અનુવાદ કરો,translation,gu,train,synthetic_educational_variant
+INT00420,"How can I build better habits, in simple words",motivation,en,test,synthetic_educational_variant
+INT00582,AI ante enti simple ga cheppu please,general_question,mix,train,synthetic_educational_variant
+INT00340,पायथन में सीएसवी कैसे पढ़ें,programming,hi,train,synthetic_educational_variant
+INT00231,धन्यवाद को हिंदी से तेलुगु में बदलो,translation,hi,train,synthetic_educational_variant
+INT00060,ఏమిటి సంగతులు,greeting,te,train,synthetic_educational_variant
+INT00317,How do I read a CSV in Python,programming,en,test,synthetic_educational_example
+INT00242,హలోని హిందీలోకి అనువదించు,translation,te,train,synthetic_educational_variant
+INT00305,Help me debug this code,programming,en,train,synthetic_educational_example
+INT00254,ఫ్రెండ్ అంటే తెలుగులో ఏమిటి,translation,te,train,synthetic_educational_variant
+INT00013,Hey PolyLingo,greeting,en,train,synthetic_educational_example
+INT00372,ફ્લાસ્ક રૂટ શું છે,programming,gu,test,synthetic_educational_variant
+INT00346,ఈ కోడ్ డీబగ్ చేయడంలో సహాయం చేయి,programming,te,train,synthetic_educational_variant
+INT00488,Mujhe confidence chahiye yaar in simple words,motivation,mix,train,synthetic_educational_variant
+INT00445,నాకు ధైర్యం చెప్పు,motivation,te,train,synthetic_educational_example
+INT00022,नमस्ते,greeting,hi,train,synthetic_educational_variant
+INT00139,पढ़ाई का टाइमटेबल बनाओ,study_help,hi,test,synthetic_educational_variant
+INT00436,मुझे सकारात्मक सलाह दो,motivation,hi,train,synthetic_educational_variant
+INT00089,Kem cho buddy,greeting,mix,train,synthetic_educational_example
+INT00424,मुझे थोड़ी प्रेरणा चाहिए,motivation,hi,train,synthetic_educational_variant
+INT00252,ధన్యవాదాలు తెలుగులో ఎలా చెప్తారు,translation,te,train,synthetic_educational_variant
+INT00146,ఎగ్జామ్ ప్రిపరేషన్‌లో సహాయం చేయి,study_help,te,test,synthetic_educational_variant
+INT00133,रिवीजन टिप्स दो,study_help,hi,train,synthetic_educational_example
+INT00330,फ्लास्क रूट क्या होता है,programming,hi,train,synthetic_educational_variant
+INT00316,"Explain a for loop with an example, in simple words",programming,en,train,synthetic_educational_variant
+INT00308,"Help me debug this code, in simple words",programming,en,train,synthetic_educational_variant
+INT00437,अच्छी आदतें कैसे बनाऊँ,motivation,hi,test,synthetic_educational_example
+INT00241,హలోని హిందీలోకి అనువదించు,translation,te,train,synthetic_educational_example
+INT00418,"How can I build better habits, please",motivation,en,train,synthetic_educational_variant
+INT00298,Mujhe Gujarati translation chahiye please,translation,mix,train,synthetic_educational_variant
+INT00183,Naku tomorrow exam undi make a study plan for my project,study_help,mix,train,synthetic_educational_variant
+INT00219,"Give the Hindi meaning of friend, for my project",translation,en,test,synthetic_educational_variant
+INT00413,Give me a positive reminder,motivation,en,train,synthetic_educational_example
+INT00294,Thank you ka Telugu meaning enti please,translation,mix,train,synthetic_educational_variant
+INT00084,Hi ela unnava in simple words,greeting,mix,train,synthetic_educational_variant
+INT00384,Python list ante enti explain chey in simple words,programming,mix,train,synthetic_educational_variant
+INT00320,"How do I read a CSV in Python, in simple words",programming,en,test,synthetic_educational_variant
+INT00555,చాట్‌బాట్ ఎలా పనిచేస్తుంది,general_question,te,train,synthetic_educational_variant
+INT00119,"Create a timetable for studying, for my project",study_help,en,train,synthetic_educational_variant
+INT00395,CSV file Python lo ela read cheyali for my project,programming,mix,train,synthetic_educational_variant
+INT00505,What is machine learning,general_question,en,train,synthetic_educational_example
+INT00187,Exam ki ela prepare avvali for my project,study_help,mix,test,synthetic_educational_variant
+INT00076,હેલો,greeting,gu,train,synthetic_educational_variant
+INT00379,પાયથોનમાં CSV કેવી રીતે વાંચવું,programming,gu,train,synthetic_educational_variant
+INT00117,Create a timetable for studying,study_help,en,train,synthetic_educational_example
+INT00515,"How does a chatbot work, for my project",general_question,en,train,synthetic_educational_variant
+INT00580,નવી ભાષા શીખવાની ટીપ્સ આપો,general_question,gu,test,synthetic_educational_variant
+INT00565,મશીન લર્નિંગ શું છે,general_question,gu,train,synthetic_educational_example
+INT00564,કૃત્રિમ બુદ્ધિ શું છે,general_question,gu,train,synthetic_educational_variant
+INT00553,చాట్‌బాట్ ఎలా పనిచేస్తుంది,general_question,te,train,synthetic_educational_example
+INT00336,फॉर लूप उदाहरण के साथ समझाओ,programming,hi,train,synthetic_educational_variant
+INT00463,મને થોડી પ્રેરણા જોઈએ,motivation,gu,test,synthetic_educational_variant
+INT00434,मुझे सकारात्मक सलाह दो,motivation,hi,train,synthetic_educational_variant
+INT00208,"What does this Telugu sentence mean, in simple words",translation,en,train,synthetic_educational_variant
+INT00255,ఫ్రెండ్ అంటే తెలుగులో ఏమిటి,translation,te,train,synthetic_educational_variant
+INT00202,"Translate hello into Hindi, please",translation,en,train,synthetic_educational_variant
+INT00180,અભ્યાસનું ટાઈમટેબલ બનાવો,study_help,gu,test,synthetic_educational_variant
+INT00016,"Hey PolyLingo, in simple words",greeting,en,train,synthetic_educational_variant
+INT00107,"Help me prepare for an exam, for my project",study_help,en,train,synthetic_educational_variant
+INT00549,టైమ్ మేనేజ్‌మెంట్ గురించి చెప్పు,general_question,te,train,synthetic_educational_example
+INT00557,కొత్త భాష నేర్చుకోవడానికి సూచనలు ఇవ్వు,general_question,te,train,synthetic_educational_example
+INT00097,Naku hello cheppu,greeting,mix,test,synthetic_educational_example
+INT00009,Good morning,greeting,en,train,synthetic_educational_example
+INT00280,આને અંગ્રેજીમાં અનુવાદ કરો,translation,gu,train,synthetic_educational_variant
+INT00495,Thodu motivation aapo for my project,motivation,mix,train,synthetic_educational_variant
+INT00496,Thodu motivation aapo in simple words,motivation,mix,train,synthetic_educational_variant
+INT00295,Thank you ka Telugu meaning enti for my project,translation,mix,test,synthetic_educational_variant
+INT00313,Explain a for loop with an example,programming,en,train,synthetic_educational_example
+INT00421,मुझे थोड़ी प्रेरणा चाहिए,motivation,hi,train,synthetic_educational_example
+INT00067,કેમ છો,greeting,gu,train,synthetic_educational_variant
+INT00480,સારી આદતો કેવી રીતે બનાવું,motivation,gu,train,synthetic_educational_variant
+INT00461,મને થોડી પ્રેરણા જોઈએ,motivation,gu,test,synthetic_educational_example
+INT00199,Revision tips cheppu please for my project,study_help,mix,train,synthetic_educational_variant
+INT00532,समय प्रबंधन के बारे में बताओ,general_question,hi,train,synthetic_educational_variant
+INT00172,આ વિષય સરળ રીતે સમજાવો,study_help,gu,train,synthetic_educational_variant
+INT00493,Thodu motivation aapo,motivation,mix,train,synthetic_educational_example
+INT00536,चैटबॉट कैसे काम करता है,general_question,hi,test,synthetic_educational_variant
+INT00453,పాజిటివ్‌గా ఉండేందుకు సలహా ఇవ్వు,motivation,te,train,synthetic_educational_example
+INT00120,"Create a timetable for studying, in simple words",study_help,en,train,synthetic_educational_variant
+INT00410,"I am stressed about exams, please",motivation,en,train,synthetic_educational_variant
+INT00377,પાયથોનમાં CSV કેવી રીતે વાંચવું,programming,gu,train,synthetic_educational_example
+INT00173,રિવિઝન ટીપ્સ આપો,study_help,gu,test,synthetic_educational_example
+INT00148,ఎగ్జామ్ ప్రిపరేషన్‌లో సహాయం చేయి,study_help,te,train,synthetic_educational_variant
+INT00101,Make me a study plan,study_help,en,train,synthetic_educational_example
+INT00169,આ વિષય સરળ રીતે સમજાવો,study_help,gu,train,synthetic_educational_example
+INT00561,કૃત્રિમ બુદ્ધિ શું છે,general_question,gu,train,synthetic_educational_example
+INT00341,పైథాన్ లిస్టులు వివరించు,programming,te,test,synthetic_educational_example
+INT00587,Machine learning kya hota hai for my project,general_question,mix,train,synthetic_educational_variant
+INT00201,Translate hello into Hindi,translation,en,train,synthetic_educational_example
+INT00452,ఎగ్జామ్ గురించి టెన్షన్‌గా ఉంది,motivation,te,train,synthetic_educational_variant
+INT00141,నాకు స్టడీ ప్లాన్ చేయి,study_help,te,train,synthetic_educational_example
+INT00075,હેલો,greeting,gu,test,synthetic_educational_variant
+INT00023,नमस्ते,greeting,hi,train,synthetic_educational_variant
+INT00193,Mare study timetable joiye,study_help,mix,train,synthetic_educational_example
+INT00325,मेरा कोड डिबग करने में मदद करो,programming,hi,train,synthetic_educational_example
+INT00015,"Hey PolyLingo, for my project",greeting,en,train,synthetic_educational_variant
+INT00417,How can I build better habits,motivation,en,test,synthetic_educational_example
+INT00259,దీనిని ఇంగ్లీష్‌లోకి మార్చు,translation,te,train,synthetic_educational_variant
+INT00043,నమస్కారం,greeting,te,train,synthetic_educational_variant
+INT00149,ఈ టాపిక్ సింపుల్‌గా చెప్పు,study_help,te,train,synthetic_educational_example
+INT00108,"Help me prepare for an exam, in simple words",study_help,en,train,synthetic_educational_variant
+INT00263,હેલોનું હિન્દીમાં ભાષાંતર કરો,translation,gu,test,synthetic_educational_variant
+INT00087,Hello namaste for my project,greeting,mix,train,synthetic_educational_variant
+INT00270,થેન્ક યુને ગુજરાતીમાં કેવી રીતે કહીએ,translation,gu,train,synthetic_educational_variant
+INT00179,અભ્યાસનું ટાઈમટેબલ બનાવો,study_help,gu,train,synthetic_educational_variant
+INT00132,यह विषय आसान भाषा में समझाओ,study_help,hi,train,synthetic_educational_variant
+INT00563,કૃત્રિમ બુદ્ધિ શું છે,general_question,gu,test,synthetic_educational_variant
+INT00464,મને થોડી પ્રેરણા જોઈએ,motivation,gu,train,synthetic_educational_variant
+INT00444,నాకు కొంచెం ప్రేరణ కావాలి,motivation,te,train,synthetic_educational_variant
+INT00396,CSV file Python lo ela read cheyali in simple words,programming,mix,train,synthetic_educational_variant
+INT00473,મને સકારાત્મક સલાહ આપો,motivation,gu,train,synthetic_educational_example
+INT00447,నాకు ధైర్యం చెప్పు,motivation,te,test,synthetic_educational_variant
+INT00427,मेरा आत्मविश्वास बढ़ाने में मदद करो,motivation,hi,train,synthetic_educational_variant
+INT00560,కొత్త భాష నేర్చుకోవడానికి సూచనలు ఇవ్వు,general_question,te,train,synthetic_educational_variant
+INT00503,"Explain artificial intelligence, for my project",general_question,en,train,synthetic_educational_variant
+INT00287,Iska Gujarati meaning batao for my project,translation,mix,train,synthetic_educational_variant
+INT00456,పాజిటివ్‌గా ఉండేందుకు సలహా ఇవ్వు,motivation,te,test,synthetic_educational_variant
+INT00052,శుభోదయం,greeting,te,train,synthetic_educational_variant
+INT00491,Naku stress ga undi please help for my project,motivation,mix,train,synthetic_educational_variant
+INT00318,"How do I read a CSV in Python, please",programming,en,train,synthetic_educational_variant
+INT00178,અભ્યાસનું ટાઈમટેબલ બનાવો,study_help,gu,train,synthetic_educational_variant
+INT00356,ఫర్ లూప్ ఉదాహరణతో చెప్పు,programming,te,test,synthetic_educational_variant
+INT00585,Machine learning kya hota hai,general_question,mix,train,synthetic_educational_example
+INT00238,इसे अंग्रेज़ी में अनुवाद करो,translation,hi,train,synthetic_educational_variant
+INT00069,સુપ્રભાત,greeting,gu,train,synthetic_educational_example
+INT00165,પરીક્ષાની તૈયારીમાં મદદ કરો,study_help,gu,train,synthetic_educational_example
+INT00212,"Translate this into Gujarati, in simple words",translation,en,test,synthetic_educational_variant
+INT00194,Mare study timetable joiye please,study_help,mix,train,synthetic_educational_variant
+INT00156,రివిజన్ టిప్స్ ఇవ్వు,study_help,te,train,synthetic_educational_variant
+INT00576,ચેટબોટ કેવી રીતે કામ કરે છે,general_question,gu,train,synthetic_educational_variant
+INT00106,"Help me prepare for an exam, please",study_help,en,train,synthetic_educational_variant
+INT00046,ఎలా ఉన్నావు,greeting,te,test,synthetic_educational_variant
+INT00190,Kal test hai please explain simply please,study_help,mix,train,synthetic_educational_variant
+INT00061,નમસ્તે,greeting,gu,train,synthetic_educational_example
+INT00404,"I need some motivation, in simple words",motivation,en,train,synthetic_educational_variant
+INT00159,చదువుకు టైమ్‌టేబుల్ తయారు చేయి,study_help,te,train,synthetic_educational_variant
+INT00267,આ વાક્યનો તેલુગુ અર્થ જણાવો,translation,gu,test,synthetic_educational_variant
+INT00185,Exam ki ela prepare avvali,study_help,mix,train,synthetic_educational_example
+INT00091,Kem cho buddy for my project,greeting,mix,train,synthetic_educational_variant
+INT00222,हैलो का तेलुगु में अनुवाद करो,translation,hi,train,synthetic_educational_variant
+INT00064,નમસ્તે,greeting,gu,train,synthetic_educational_variant
+INT00392,For loop ni example tho cheppu in simple words,programming,mix,test,synthetic_educational_variant
+INT00450,ఎగ్జామ్ గురించి టెన్షన్‌గా ఉంది,motivation,te,train,synthetic_educational_variant
+INT00489,Naku stress ga undi please help,motivation,mix,train,synthetic_educational_example
+INT00327,मेरा कोड डिबग करने में मदद करो,programming,hi,train,synthetic_educational_variant
+INT00439,अच्छी आदतें कैसे बनाऊँ,motivation,hi,train,synthetic_educational_variant
+INT00381,Python list ante enti explain chey,programming,mix,test,synthetic_educational_example
+INT00506,"What is machine learning, please",general_question,en,train,synthetic_educational_variant
+INT00111,"Explain this topic simply, for my project",study_help,en,train,synthetic_educational_variant
+INT00286,Iska Gujarati meaning batao please,translation,mix,train,synthetic_educational_variant
+INT00188,Exam ki ela prepare avvali in simple words,study_help,mix,train,synthetic_educational_variant
+INT00150,ఈ టాపిక్ సింపుల్‌గా చెప్పు,study_help,te,test,synthetic_educational_variant
+INT00362,પાયથોન લિસ્ટ સમજાવો,programming,gu,train,synthetic_educational_variant
+INT00428,मेरा आत्मविश्वास बढ़ाने में मदद करो,motivation,hi,train,synthetic_educational_variant
+INT00256,ఫ్రెండ్ అంటే తెలుగులో ఏమిటి,translation,te,train,synthetic_educational_variant
+INT00519,"Give me tips for learning a new language, for my project",general_question,en,train,synthetic_educational_variant
+INT00177,અભ્યાસનું ટાઈમટેબલ બનાવો,study_help,gu,test,synthetic_educational_example
+INT00020,"How are you, in simple words",greeting,en,train,synthetic_educational_variant
+INT00029,सुप्रभात,greeting,hi,train,synthetic_educational_example
+INT00228,इस वाक्य का गुजराती अर्थ बताओ,translation,hi,train,synthetic_educational_variant
+INT00144,నాకు స్టడీ ప్లాన్ చేయి,study_help,te,train,synthetic_educational_variant
+INT00310,"What is a Flask route, please",programming,en,test,synthetic_educational_variant
+INT00581,AI ante enti simple ga cheppu,general_question,mix,train,synthetic_educational_example
+INT00216,"How do I say thank you in Telugu, in simple words",translation,en,train,synthetic_educational_variant
+INT00114,"Give me revision tips, please",study_help,en,train,synthetic_educational_variant
+INT00502,"Explain artificial intelligence, please",general_question,en,train,synthetic_educational_variant
+INT00412,"I am stressed about exams, in simple words",motivation,en,test,synthetic_educational_variant
+INT00583,AI ante enti simple ga cheppu for my project,general_question,mix,train,synthetic_educational_variant
+INT00403,"I need some motivation, for my project",motivation,en,train,synthetic_educational_variant
+INT00314,"Explain a for loop with an example, please",programming,en,train,synthetic_educational_variant
+INT00432,मैं परीक्षा को लेकर तनाव में हूँ,motivation,hi,train,synthetic_educational_variant
+INT00012,"Good morning, in simple words",greeting,en,test,synthetic_educational_variant
+INT00498,"I am worried, konchem encourage chey please",motivation,mix,train,synthetic_educational_variant
+INT00401,I need some motivation,motivation,en,train,synthetic_educational_example
+INT00309,What is a Flask route,programming,en,train,synthetic_educational_example
+INT00024,नमस्ते,greeting,hi,train,synthetic_educational_variant
+INT00014,"Hey PolyLingo, please",greeting,en,test,synthetic_educational_variant
+INT00523,कृत्रिम बुद्धिमत्ता क्या है,general_question,hi,train,synthetic_educational_variant
+INT00126,परीक्षा की तैयारी में मदद करो,study_help,hi,train,synthetic_educational_variant
+INT00475,મને સકારાત્મક સલાહ આપો,motivation,gu,train,synthetic_educational_variant
+INT00504,"Explain artificial intelligence, in simple words",general_question,en,train,synthetic_educational_variant
+INT00163,મારા માટે અભ્યાસનો પ્લાન બનાવો,study_help,gu,test,synthetic_educational_variant
+INT00535,चैटबॉट कैसे काम करता है,general_question,hi,train,synthetic_educational_variant
+INT00053,హలో,greeting,te,train,synthetic_educational_example
+INT00088,Hello namaste in simple words,greeting,mix,train,synthetic_educational_variant
+INT00184,Naku tomorrow exam undi make a study plan in simple words,study_help,mix,train,synthetic_educational_variant
+INT00054,హలో,greeting,te,test,synthetic_educational_variant
+INT00155,రివిజన్ టిప్స్ ఇవ్వు,study_help,te,train,synthetic_educational_variant
+INT00246,ఈ వాక్యానికి గుజరాతీ అర్థం చెప్పు,translation,te,train,synthetic_educational_variant
+INT00070,સુપ્રભાત,greeting,gu,train,synthetic_educational_variant
+INT00040,क्या हाल है,greeting,hi,train,synthetic_educational_variant
+INT00531,समय प्रबंधन के बारे में बताओ,general_question,hi,test,synthetic_educational_variant
+INT00191,Kal test hai please explain simply for my project,study_help,mix,train,synthetic_educational_variant
+INT00342,పైథాన్ లిస్టులు వివరించు,programming,te,train,synthetic_educational_variant
+INT00283,Hello ni Telugu lo translate chey for my project,translation,mix,train,synthetic_educational_variant
+INT00248,ఈ వాక్యానికి గుజరాతీ అర్థం చెప్పు,translation,te,train,synthetic_educational_variant
+INT00292,Ee sentence ko English me convert cheyyi in simple words,translation,mix,test,synthetic_educational_variant
+INT00027,आप कैसे हैं,greeting,hi,train,synthetic_educational_variant
+INT00367,મારો કોડ ડિબગ કરવામાં મદદ કરો,programming,gu,train,synthetic_educational_variant
+INT00077,શું ચાલે છે,greeting,gu,train,synthetic_educational_example
+INT00142,నాకు స్టడీ ప్లాన్ చేయి,study_help,te,train,synthetic_educational_variant
+INT00210,"Translate this into Gujarati, please",translation,en,test,synthetic_educational_variant
+INT00171,આ વિષય સરળ રીતે સમજાવો,study_help,gu,train,synthetic_educational_variant
+INT00003,"Hello, for my project",greeting,en,train,synthetic_educational_variant
+INT00365,મારો કોડ ડિબગ કરવામાં મદદ કરો,programming,gu,train,synthetic_educational_example
+INT00533,चैटबॉट कैसे काम करता है,general_question,hi,train,synthetic_educational_example
+INT00508,"What is machine learning, in simple words",general_question,en,test,synthetic_educational_variant
+INT00157,చదువుకు టైమ్‌టేబుల్ తయారు చేయి,study_help,te,train,synthetic_educational_example
+INT00078,શું ચાલે છે,greeting,gu,train,synthetic_educational_variant
+INT00181,Naku tomorrow exam undi make a study plan,study_help,mix,train,synthetic_educational_example
+INT00140,पढ़ाई का टाइमटेबल बनाओ,study_help,hi,train,synthetic_educational_variant
+INT00214,"How do I say thank you in Telugu, please",translation,en,test,synthetic_educational_variant
+INT00376,ફોર લૂપ ઉદાહરણ સાથે સમજાવો,programming,gu,train,synthetic_educational_variant
+INT00419,"How can I build better habits, for my project",motivation,en,train,synthetic_educational_variant
+INT00073,હેલો,greeting,gu,train,synthetic_educational_example
+INT00567,મશીન લર્નિંગ શું છે,general_question,gu,train,synthetic_educational_variant
+INT00063,નમસ્તે,greeting,gu,test,synthetic_educational_variant
+INT00408,"Help me feel confident, in simple words",motivation,en,train,synthetic_educational_variant
+INT00018,"How are you, please",greeting,en,train,synthetic_educational_variant
+INT00579,નવી ભાષા શીખવાની ટીપ્સ આપો,general_question,gu,train,synthetic_educational_variant
+INT00592,Time management tips cheppu in simple words,general_question,mix,train,synthetic_educational_variant
+INT00547,మెషిన్ లెర్నింగ్ అంటే ఏమిటి,general_question,te,test,synthetic_educational_variant
+INT00034,हेलो,greeting,hi,train,synthetic_educational_variant
+INT00262,હેલોનું હિન્દીમાં ભાષાંતર કરો,translation,gu,train,synthetic_educational_variant
+INT00130,यह विषय आसान भाषा में समझाओ,study_help,hi,train,synthetic_educational_variant
+INT00448,నాకు ధైర్యం చెప్పు,motivation,te,train,synthetic_educational_variant
+INT00138,पढ़ाई का टाइमटेबल बनाओ,study_help,hi,test,synthetic_educational_variant
+INT00019,"How are you, for my project",greeting,en,train,synthetic_educational_variant
+INT00509,Tell me about time management,general_question,en,train,synthetic_educational_example
+INT00145,ఎగ్జామ్ ప్రిపరేషన్‌లో సహాయం చేయి,study_help,te,train,synthetic_educational_example
+INT00543,ఆర్టిఫిషియల్ ఇంటెలిజెన్స్ అంటే ఏమిటి,general_question,te,train,synthetic_educational_variant
+INT00442,నాకు కొంచెం ప్రేరణ కావాలి,motivation,te,test,synthetic_educational_variant
+INT00005,Hi there,greeting,en,train,synthetic_educational_example
+INT00038,क्या हाल है,greeting,hi,train,synthetic_educational_variant
+INT00269,થેન્ક યુને ગુજરાતીમાં કેવી રીતે કહીએ,translation,gu,train,synthetic_educational_example
+INT00526,मशीन लर्निंग क्या होती है,general_question,hi,train,synthetic_educational_variant
+INT00154,రివిజన్ టిప్స్ ఇవ్వు,study_help,te,test,synthetic_educational_variant
+INT00358,పైథాన్‌లో CSV ఎలా చదవాలి,programming,te,train,synthetic_educational_variant
+INT00203,"Translate hello into Hindi, for my project",translation,en,train,synthetic_educational_variant
+INT00303,"Explain Python lists, for my project",programming,en,train,synthetic_educational_variant
+INT00423,मुझे थोड़ी प्रेरणा चाहिए,motivation,hi,train,synthetic_educational_variant
+INT00290,Ee sentence ko English me convert cheyyi please,translation,mix,test,synthetic_educational_variant
+INT00568,મશીન લર્નિંગ શું છે,general_question,gu,train,synthetic_educational_variant
+INT00134,रिवीजन टिप्स दो,study_help,hi,train,synthetic_educational_variant
+INT00162,મારા માટે અભ્યાસનો પ્લાન બનાવો,study_help,gu,train,synthetic_educational_variant
+INT00268,આ વાક્યનો તેલુગુ અર્થ જણાવો,translation,gu,train,synthetic_educational_variant
+INT00538,नई भाषा सीखने के सुझाव दो,general_question,hi,test,synthetic_educational_variant
+INT00281,Hello ni Telugu lo translate chey,translation,mix,train,synthetic_educational_example
+INT00021,नमस्ते,greeting,hi,train,synthetic_educational_example
+INT00467,મારો આત્મવિશ્વાસ વધારવામાં મદદ કરો,motivation,gu,train,synthetic_educational_variant
+INT00386,Mera Flask code error de raha hai please,programming,mix,train,synthetic_educational_variant
+INT00337,पायथन में सीएसवी कैसे पढ़ें,programming,hi,test,synthetic_educational_example
+INT00121,मेरे लिए पढ़ाई का प्लान बनाओ,study_help,hi,train,synthetic_educational_example
+INT00469,પરીક્ષાને લઈને તણાવ છે,motivation,gu,train,synthetic_educational_example
+INT00415,"Give me a positive reminder, for my project",motivation,en,train,synthetic_educational_variant
+INT00588,Machine learning kya hota hai in simple words,general_question,mix,train,synthetic_educational_variant
+INT00042,నమస్కారం,greeting,te,test,synthetic_educational_variant
+INT00497,"I am worried, konchem encourage chey",motivation,mix,train,synthetic_educational_example
+INT00289,Ee sentence ko English me convert cheyyi,translation,mix,train,synthetic_educational_example
+INT00459,మంచి అలవాట్లు ఎలా పెంచుకోవాలి,motivation,te,train,synthetic_educational_variant
+INT00574,ચેટબોટ કેવી રીતે કામ કરે છે,general_question,gu,train,synthetic_educational_variant
+INT00258,దీనిని ఇంగ్లీష్‌లోకి మార్చు,translation,te,test,synthetic_educational_variant
+INT00245,ఈ వాక్యానికి గుజరాతీ అర్థం చెప్పు,translation,te,train,synthetic_educational_example
+INT00319,"How do I read a CSV in Python, for my project",programming,en,train,synthetic_educational_variant
+INT00357,పైథాన్‌లో CSV ఎలా చదవాలి,programming,te,train,synthetic_educational_example
+INT00161,મારા માટે અભ્યાસનો પ્લાન બનાવો,study_help,gu,train,synthetic_educational_example
+INT00348,ఈ కోడ్ డీబగ్ చేయడంలో సహాయం చేయి,programming,te,test,synthetic_educational_variant
+INT00278,આને અંગ્રેજીમાં અનુવાદ કરો,translation,gu,train,synthetic_educational_variant
+INT00422,मुझे थोड़ी प्रेरणा चाहिए,motivation,hi,train,synthetic_educational_variant
+INT00112,"Explain this topic simply, in simple words",study_help,en,train,synthetic_educational_variant
+INT00152,ఈ టాపిక్ సింపుల్‌గా చెప్పు,study_help,te,train,synthetic_educational_variant
+INT00332,फ्लास्क रूट क्या होता है,programming,hi,test,synthetic_educational_variant
+INT00080,શું ચાલે છે,greeting,gu,train,synthetic_educational_variant
+INT00250,ధన్యవాదాలు తెలుగులో ఎలా చెప్తారు,translation,te,train,synthetic_educational_variant
+INT00544,ఆర్టిఫిషియల్ ఇంటెలిజెన్స్ అంటే ఏమిటి,general_question,te,train,synthetic_educational_variant
+INT00443,నాకు కొంచెం ప్రేరణ కావాలి,motivation,te,train,synthetic_educational_variant
+INT00514,"How does a chatbot work, please",general_question,en,test,synthetic_educational_variant
+INT00458,మంచి అలవాట్లు ఎలా పెంచుకోవాలి,motivation,te,train,synthetic_educational_variant
+INT00405,Help me feel confident,motivation,en,train,synthetic_educational_example
+INT00200,Revision tips cheppu please in simple words,study_help,mix,train,synthetic_educational_variant
+INT00457,మంచి అలవాట్లు ఎలా పెంచుకోవాలి,motivation,te,train,synthetic_educational_example
+INT00195,Mare study timetable joiye for my project,study_help,mix,test,synthetic_educational_variant
+INT00487,Mujhe confidence chahiye yaar for my project,motivation,mix,train,synthetic_educational_variant
+INT00554,చాట్‌బాట్ ఎలా పనిచేస్తుంది,general_question,te,train,synthetic_educational_variant
+INT00206,"What does this Telugu sentence mean, please",translation,en,train,synthetic_educational_variant
+INT00360,పైథాన్‌లో CSV ఎలా చదవాలి,programming,te,train,synthetic_educational_variant
+INT00247,ఈ వాక్యానికి గుజరాతీ అర్థం చెప్పు,translation,te,test,synthetic_educational_variant
+INT00361,પાયથોન લિસ્ટ સમજાવો,programming,gu,train,synthetic_educational_example
+INT00352,ఫ్లాస్క్ రూట్ అంటే ఏమిటి,programming,te,train,synthetic_educational_variant
+INT00086,Hello namaste please,greeting,mix,train,synthetic_educational_variant
+INT00539,नई भाषा सीखने के सुझाव दो,general_question,hi,train,synthetic_educational_variant
+INT00048,ఎలా ఉన్నావు,greeting,te,test,synthetic_educational_variant
+INT00008,"Hi there, in simple words",greeting,en,train,synthetic_educational_variant
+INT00359,పైథాన్‌లో CSV ఎలా చదవాలి,programming,te,train,synthetic_educational_variant
+INT00599,Navi language kem shikhvi for my project,general_question,mix,train,synthetic_educational_variant
+INT00339,पायथन में सीएसवी कैसे पढ़ें,programming,hi,train,synthetic_educational_variant
+INT00407,"Help me feel confident, for my project",motivation,en,test,synthetic_educational_variant
+INT00227,इस वाक्य का गुजराती अर्थ बताओ,translation,hi,train,synthetic_educational_variant
+INT00039,क्या हाल है,greeting,hi,train,synthetic_educational_variant
+INT00334,फॉर लूप उदाहरण के साथ समझाओ,programming,hi,train,synthetic_educational_variant
+INT00237,इसे अंग्रेज़ी में अनुवाद करो,translation,hi,train,synthetic_educational_example
+INT00373,ફોર લૂપ ઉદાહરણ સાથે સમજાવો,programming,gu,test,synthetic_educational_example
+INT00094,Namaskaram how are you please,greeting,mix,train,synthetic_educational_variant
+INT00569,સમય વ્યવસ્થાપન વિશે જણાવો,general_question,gu,train,synthetic_educational_example
+INT00552,టైమ్ మేనేజ్‌మెంట్ గురించి చెప్పు,general_question,te,train,synthetic_educational_variant
+INT00230,धन्यवाद को हिंदी से तेलुगु में बदलो,translation,hi,train,synthetic_educational_variant
+INT00468,મારો આત્મવિશ્વાસ વધારવામાં મદદ કરો,motivation,gu,test,synthetic_educational_variant
+INT00351,ఫ్లాస్క్ రూట్ అంటే ఏమిటి,programming,te,train,synthetic_educational_variant
+INT00099,Naku hello cheppu for my project,greeting,mix,train,synthetic_educational_variant
+INT00558,కొత్త భాష నేర్చుకోవడానికి సూచనలు ఇవ్వు,general_question,te,train,synthetic_educational_variant
+INT00056,హలో,greeting,te,train,synthetic_educational_variant
+INT00510,"Tell me about time management, please",general_question,en,test,synthetic_educational_variant
+INT00207,"What does this Telugu sentence mean, for my project",translation,en,train,synthetic_educational_variant
+INT00032,सुप्रभात,greeting,hi,train,synthetic_educational_variant
+INT00051,శుభోదయం,greeting,te,train,synthetic_educational_variant
+INT00331,फ्लास्क रूट क्या होता है,programming,hi,train,synthetic_educational_variant
+INT00335,फॉर लूप उदाहरण के साथ समझाओ,programming,hi,test,synthetic_educational_variant
+INT00584,AI ante enti simple ga cheppu in simple words,general_question,mix,train,synthetic_educational_variant
+INT00479,સારી આદતો કેવી રીતે બનાવું,motivation,gu,train,synthetic_educational_variant
+INT00211,"Translate this into Gujarati, for my project",translation,en,train,synthetic_educational_variant
+INT00402,"I need some motivation, please",motivation,en,train,synthetic_educational_variant
+INT00182,Naku tomorrow exam undi make a study plan please,study_help,mix,test,synthetic_educational_variant
+INT00570,સમય વ્યવસ્થાપન વિશે જણાવો,general_question,gu,train,synthetic_educational_variant
+INT00409,I am stressed about exams,motivation,en,train,synthetic_educational_example
+INT00050,శుభోదయం,greeting,te,train,synthetic_educational_variant
+INT00049,శుభోదయం,greeting,te,train,synthetic_educational_example
+INT00098,Naku hello cheppu please,greeting,mix,test,synthetic_educational_variant
+INT00209,Translate this into Gujarati,translation,en,train,synthetic_educational_example
+INT00355,ఫర్ లూప్ ఉదాహరణతో చెప్పు,programming,te,train,synthetic_educational_variant
+INT00125,परीक्षा की तैयारी में मदद करो,study_help,hi,train,synthetic_educational_example
+INT00243,హలోని హిందీలోకి అనువదించు,translation,te,train,synthetic_educational_variant
+INT00296,Thank you ka Telugu meaning enti in simple words,translation,mix,test,synthetic_educational_variant
+INT00293,Thank you ka Telugu meaning enti,translation,mix,train,synthetic_educational_example
+INT00521,कृत्रिम बुद्धिमत्ता क्या है,general_question,hi,train,synthetic_educational_example
+INT00400,Code debug cheyadaniki help kavali in simple words,programming,mix,train,synthetic_educational_variant
+INT00110,"Explain this topic simply, please",study_help,en,train,synthetic_educational_variant
+INT00416,"Give me a positive reminder, in simple words",motivation,en,test,synthetic_educational_variant
+INT00343,పైథాన్ లిస్టులు వివరించు,programming,te,train,synthetic_educational_variant
+INT00517,Give me tips for learning a new language,general_question,en,train,synthetic_educational_example
+INT00122,मेरे लिए पढ़ाई का प्लान बनाओ,study_help,hi,train,synthetic_educational_variant
+INT00264,હેલોનું હિન્દીમાં ભાષાંતર કરો,translation,gu,train,synthetic_educational_variant
+INT00398,Code debug cheyadaniki help kavali please,programming,mix,test,synthetic_educational_variant
+INT00170,આ વિષય સરળ રીતે સમજાવો,study_help,gu,train,synthetic_educational_variant
+INT00017,How are you,greeting,en,train,synthetic_educational_example
+INT00035,हेलो,greeting,hi,train,synthetic_educational_variant
+INT00378,પાયથોનમાં CSV કેવી રીતે વાંચવું,programming,gu,train,synthetic_educational_variant
+INT00589,Time management tips cheppu,general_question,mix,test,synthetic_educational_example
+INT00524,कृत्रिम बुद्धिमत्ता क्या है,general_question,hi,train,synthetic_educational_variant
+INT00363,પાયથોન લિસ્ટ સમજાવો,programming,gu,train,synthetic_educational_variant
+INT00037,क्या हाल है,greeting,hi,train,synthetic_educational_example
+INT00004,"Hello, in simple words",greeting,en,train,synthetic_educational_variant
+INT00499,"I am worried, konchem encourage chey for my project",motivation,mix,test,synthetic_educational_variant
+INT00540,नई भाषा सीखने के सुझाव दो,general_question,hi,train,synthetic_educational_variant
+INT00118,"Create a timetable for studying, please",study_help,en,train,synthetic_educational_variant
+INT00476,મને સકારાત્મક સલાહ આપો,motivation,gu,train,synthetic_educational_variant
+INT00302,"Explain Python lists, please",programming,en,train,synthetic_educational_variant
+INT00011,"Good morning, for my project",greeting,en,test,synthetic_educational_variant
+INT00174,રિવિઝન ટીપ્સ આપો,study_help,gu,train,synthetic_educational_variant
+INT00483,Exam tension undi motivate chey for my project,motivation,mix,train,synthetic_educational_variant
+INT00116,"Give me revision tips, in simple words",study_help,en,train,synthetic_educational_variant
+INT00511,"Tell me about time management, for my project",general_question,en,train,synthetic_educational_variant
+INT00062,નમસ્તે,greeting,gu,test,synthetic_educational_variant
+INT00232,धन्यवाद को हिंदी से तेलुगु में बदलो,translation,hi,train,synthetic_educational_variant
+INT00265,આ વાક્યનો તેલુગુ અર્થ જણાવો,translation,gu,train,synthetic_educational_example
+INT00529,समय प्रबंधन के बारे में बताओ,general_question,hi,train,synthetic_educational_example
+INT00438,अच्छी आदतें कैसे बनाऊँ,motivation,hi,train,synthetic_educational_variant
+INT00528,मशीन लर्निंग क्या होती है,general_question,hi,test,synthetic_educational_variant
+INT00344,పైథాన్ లిస్టులు వివరించు,programming,te,train,synthetic_educational_variant
+INT00501,Explain artificial intelligence,general_question,en,train,synthetic_educational_example
+INT00571,સમય વ્યવસ્થાપન વિશે જણાવો,general_question,gu,train,synthetic_educational_variant
+INT00366,મારો કોડ ડિબગ કરવામાં મદદ કરો,programming,gu,train,synthetic_educational_variant
+INT00103,"Make me a study plan, for my project",study_help,en,test,synthetic_educational_variant
+INT00354,ఫర్ లూప్ ఉదాహరణతో చెప్పు,programming,te,train,synthetic_educational_variant
+INT00542,ఆర్టిఫిషియల్ ఇంటెలిజెన్స్ అంటే ఏమిటి,general_question,te,train,synthetic_educational_variant
+INT00494,Thodu motivation aapo please,motivation,mix,train,synthetic_educational_variant
+INT00435,मुझे सकारात्मक सलाह दो,motivation,hi,train,synthetic_educational_variant
+INT00109,Explain this topic simply,study_help,en,test,synthetic_educational_example
+INT00485,Mujhe confidence chahiye yaar,motivation,mix,train,synthetic_educational_example
+INT00311,"What is a Flask route, for my project",programming,en,train,synthetic_educational_variant
+INT00478,સારી આદતો કેવી રીતે બનાવું,motivation,gu,train,synthetic_educational_variant
+INT00136,रिवीजन टिप्स दो,study_help,hi,train,synthetic_educational_variant
+INT00085,Hello namaste,greeting,mix,test,synthetic_educational_example
+INT00598,Navi language kem shikhvi please,general_question,mix,train,synthetic_educational_variant
+INT00244,హలోని హిందీలోకి అనువదించు,translation,te,train,synthetic_educational_variant
+INT00338,पायथन में सीएसवी कैसे पढ़ें,programming,hi,train,synthetic_educational_variant
+INT00066,કેમ છો,greeting,gu,train,synthetic_educational_variant
+INT00065,કેમ છો,greeting,gu,test,synthetic_educational_example
+INT00393,CSV file Python lo ela read cheyali,programming,mix,train,synthetic_educational_example
+INT00273,ફ્રેન્ડનો અર્થ શું થાય,translation,gu,train,synthetic_educational_example
+INT00545,మెషిన్ లెర్నింగ్ అంటే ఏమిటి,general_question,te,train,synthetic_educational_example
+INT00036,हेलो,greeting,hi,train,synthetic_educational_variant
+INT00249,ధన్యవాదాలు తెలుగులో ఎలా చెప్తారు,translation,te,test,synthetic_educational_example
+INT00375,ફોર લૂપ ઉદાહરણ સાથે સમજાવો,programming,gu,train,synthetic_educational_variant
+INT00044,నమస్కారం,greeting,te,train,synthetic_educational_variant
+INT00041,నమస్కారం,greeting,te,train,synthetic_educational_example
+INT00291,Ee sentence ko English me convert cheyyi for my project,translation,mix,train,synthetic_educational_variant
+INT00124,मेरे लिए पढ़ाई का प्लान बनाओ,study_help,hi,test,synthetic_educational_variant
+INT00030,सुप्रभात,greeting,hi,train,synthetic_educational_variant
+INT00123,मेरे लिए पढ़ाई का प्लान बनाओ,study_help,hi,train,synthetic_educational_variant
+INT00158,చదువుకు టైమ్‌టేబుల్ తయారు చేయి,study_help,te,train,synthetic_educational_variant
+INT00414,"Give me a positive reminder, please",motivation,en,train,synthetic_educational_variant
+INT00500,"I am worried, konchem encourage chey in simple words",motivation,mix,test,synthetic_educational_variant
+INT00462,મને થોડી પ્રેરણા જોઈએ,motivation,gu,train,synthetic_educational_variant
+INT00010,"Good morning, please",greeting,en,train,synthetic_educational_variant
+INT00534,चैटबॉट कैसे काम करता है,general_question,hi,train,synthetic_educational_variant
+INT00166,પરીક્ષાની તૈયારીમાં મદદ કરો,study_help,gu,train,synthetic_educational_variant
+INT00307,"Help me debug this code, for my project",programming,en,test,synthetic_educational_variant
+INT00001,Hello,greeting,en,train,synthetic_educational_example
+INT00513,How does a chatbot work,general_question,en,train,synthetic_educational_example
+INT00399,Code debug cheyadaniki help kavali for my project,programming,mix,train,synthetic_educational_variant
+INT00530,समय प्रबंधन के बारे में बताओ,general_question,hi,train,synthetic_educational_variant
+INT00083,Hi ela unnava for my project,greeting,mix,test,synthetic_educational_variant
+INT00451,ఎగ్జామ్ గురించి టెన్షన్‌గా ఉంది,motivation,te,train,synthetic_educational_variant
+INT00192,Kal test hai please explain simply in simple words,study_help,mix,train,synthetic_educational_variant
+INT00490,Naku stress ga undi please help please,motivation,mix,train,synthetic_educational_variant
+INT00102,"Make me a study plan, please",study_help,en,train,synthetic_educational_variant
+INT00312,"What is a Flask route, in simple words",programming,en,test,synthetic_educational_variant
+INT00455,పాజిటివ్‌గా ఉండేందుకు సలహా ఇవ్వు,motivation,te,train,synthetic_educational_variant
+INT00328,मेरा कोड डिबग करने में मदद करो,programming,hi,train,synthetic_educational_variant
+INT00431,मैं परीक्षा को लेकर तनाव में हूँ,motivation,hi,train,synthetic_educational_variant
+INT00153,రివిజన్ టిప్స్ ఇవ్వు,study_help,te,train,synthetic_educational_example
+INT00321,पायथन लिस्ट समझाओ,programming,hi,test,synthetic_educational_example
+INT00446,నాకు ధైర్యం చెప్పు,motivation,te,train,synthetic_educational_variant
+INT00055,హలో,greeting,te,train,synthetic_educational_variant
+INT00260,దీనిని ఇంగ్లీష్‌లోకి మార్చు,translation,te,train,synthetic_educational_variant
+INT00092,Kem cho buddy in simple words,greeting,mix,train,synthetic_educational_variant
+INT00391,For loop ni example tho cheppu for my project,programming,mix,test,synthetic_educational_variant
+INT00257,దీనిని ఇంగ్లీష్‌లోకి మార్చు,translation,te,train,synthetic_educational_example
+INT00507,"What is machine learning, for my project",general_question,en,train,synthetic_educational_variant
+INT00369,ફ્લાસ્ક રૂટ શું છે,programming,gu,train,synthetic_educational_example
+INT00449,ఎగ్జామ్ గురించి టెన్షన్‌గా ఉంది,motivation,te,train,synthetic_educational_example
+INT00472,પરીક્ષાને લઈને તણાવ છે,motivation,gu,test,synthetic_educational_variant
+INT00002,"Hello, please",greeting,en,train,synthetic_educational_variant
+INT00233,फ्रेंड का हिंदी अर्थ क्या है,translation,hi,train,synthetic_educational_example
+INT00556,చాట్‌బాట్ ఎలా పనిచేస్తుంది,general_question,te,train,synthetic_educational_variant
+INT00223,हैलो का तेलुगु में अनुवाद करो,translation,hi,train,synthetic_educational_variant
+INT00151,ఈ టాపిక్ సింపుల్‌గా చెప్పు,study_help,te,test,synthetic_educational_variant
+INT00527,मशीन लर्निंग क्या होती है,general_question,hi,train,synthetic_educational_variant
+INT00175,રિવિઝન ટીપ્સ આપો,study_help,gu,train,synthetic_educational_variant
+INT00329,फ्लास्क रूट क्या होता है,programming,hi,train,synthetic_educational_example
+INT00394,CSV file Python lo ela read cheyali please,programming,mix,train,synthetic_educational_variant
+INT00137,पढ़ाई का टाइमटेबल बनाओ,study_help,hi,test,synthetic_educational_example
+INT00385,Mera Flask code error de raha hai,programming,mix,train,synthetic_educational_example
+INT00522,कृत्रिम बुद्धिमत्ता क्या है,general_question,hi,train,synthetic_educational_variant
+INT00454,పాజిటివ్‌గా ఉండేందుకు సలహా ఇవ్వు,motivation,te,train,synthetic_educational_variant
+INT00350,ఫ్లాస్క్ రూట్ అంటే ఏమిటి,programming,te,train,synthetic_educational_variant
+INT00059,ఏమిటి సంగతులు,greeting,te,test,synthetic_educational_variant
+INT00370,ફ્લાસ્ક રૂટ શું છે,programming,gu,train,synthetic_educational_variant
+INT00486,Mujhe confidence chahiye yaar please,motivation,mix,train,synthetic_educational_variant
+INT00006,"Hi there, please",greeting,en,train,synthetic_educational_variant
+INT00492,Naku stress ga undi please help in simple words,motivation,mix,train,synthetic_educational_variant
+INT00284,Hello ni Telugu lo translate chey in simple words,translation,mix,test,synthetic_educational_variant
+INT00129,यह विषय आसान भाषा में समझाओ,study_help,hi,train,synthetic_educational_example
+INT00562,કૃત્રિમ બુદ્ધિ શું છે,general_question,gu,train,synthetic_educational_variant
+INT00240,इसे अंग्रेज़ी में अनुवाद करो,translation,hi,train,synthetic_educational_variant
+INT00484,Exam tension undi motivate chey in simple words,motivation,mix,train,synthetic_educational_variant
+INT00196,Mare study timetable joiye in simple words,study_help,mix,test,synthetic_educational_variant
+INT00198,Revision tips cheppu please please,study_help,mix,train,synthetic_educational_variant
+INT00525,मशीन लर्निंग क्या होती है,general_question,hi,train,synthetic_educational_example
+INT00306,"Help me debug this code, please",programming,en,train,synthetic_educational_variant
+INT00520,"Give me tips for learning a new language, in simple words",general_question,en,train,synthetic_educational_variant
+INT00573,ચેટબોટ કેવી રીતે કામ કરે છે,general_question,gu,test,synthetic_educational_example
+INT00516,"How does a chatbot work, in simple words",general_question,en,train,synthetic_educational_variant
+INT00548,మెషిన్ లెర్నింగ్ అంటే ఏమిటి,general_question,te,train,synthetic_educational_variant
+INT00322,पायथन लिस्ट समझाओ,programming,hi,train,synthetic_educational_variant
+INT00079,શું ચાલે છે,greeting,gu,train,synthetic_educational_variant
+INT00057,ఏమిటి సంగతులు,greeting,te,test,synthetic_educational_example
+INT00441,నాకు కొంచెం ప్రేరణ కావాలి,motivation,te,train,synthetic_educational_example
+INT00025,आप कैसे हैं,greeting,hi,train,synthetic_educational_example
+INT00387,Mera Flask code error de raha hai for my project,programming,mix,train,synthetic_educational_variant
+INT00551,టైమ్ మేనేజ్‌మెంట్ గురించి చెప్పు,general_question,te,train,synthetic_educational_variant
+INT00253,ఫ్రెండ్ అంటే తెలుగులో ఏమిటి,translation,te,test,synthetic_educational_example
+INT00261,હેલોનું હિન્દીમાં ભાષાંતર કરો,translation,gu,train,synthetic_educational_example
+INT00071,સુપ્રભાત,greeting,gu,train,synthetic_educational_variant
+INT00113,Give me revision tips,study_help,en,train,synthetic_educational_example
+INT00186,Exam ki ela prepare avvali please,study_help,mix,train,synthetic_educational_variant
+INT00205,What does this Telugu sentence mean,translation,en,test,synthetic_educational_example
+INT00299,Mujhe Gujarati translation chahiye for my project,translation,mix,train,synthetic_educational_variant
+INT00578,નવી ભાષા શીખવાની ટીપ્સ આપો,general_question,gu,train,synthetic_educational_variant
+INT00220,"Give the Hindi meaning of friend, in simple words",translation,en,train,synthetic_educational_variant
+INT00300,Mujhe Gujarati translation chahiye in simple words,translation,mix,train,synthetic_educational_variant
+INT00383,Python list ante enti explain chey for my project,programming,mix,test,synthetic_educational_variant
+INT00135,रिवीजन टिप्स दो,study_help,hi,train,synthetic_educational_variant
+INT00276,ફ્રેન્ડનો અર્થ શું થાય,translation,gu,train,synthetic_educational_variant
+INT00288,Iska Gujarati meaning batao in simple words,translation,mix,train,synthetic_educational_variant
+INT00382,Python list ante enti explain chey please,programming,mix,train,synthetic_educational_variant
+INT00127,परीक्षा की तैयारी में मदद करो,study_help,hi,test,synthetic_educational_variant
+INT00595,Chatbot ela work chestundi for my project,general_question,mix,train,synthetic_educational_variant
+INT00272,થેન્ક યુને ગુજરાતીમાં કેવી રીતે કહીએ,translation,gu,train,synthetic_educational_variant
+INT00147,ఎగ్జామ్ ప్రిపరేషన్‌లో సహాయం చేయి,study_help,te,train,synthetic_educational_variant
+INT00470,પરીક્ષાને લઈને તણાવ છે,motivation,gu,train,synthetic_educational_variant
+INT00406,"Help me feel confident, please",motivation,en,test,synthetic_educational_variant
+INT00512,"Tell me about time management, in simple words",general_question,en,train,synthetic_educational_variant
+INT00218,"Give the Hindi meaning of friend, please",translation,en,train,synthetic_educational_variant
+INT00323,पायथन लिस्ट समझाओ,programming,hi,train,synthetic_educational_variant
+INT00217,Give the Hindi meaning of friend,translation,en,train,synthetic_educational_example
+INT00068,કેમ છો,greeting,gu,test,synthetic_educational_variant
+INT00275,ફ્રેન્ડનો અર્થ શું થાય,translation,gu,train,synthetic_educational_variant
+INT00411,"I am stressed about exams, for my project",motivation,en,train,synthetic_educational_variant
+INT00324,पायथन लिस्ट समझाओ,programming,hi,train,synthetic_educational_variant
+INT00590,Time management tips cheppu please,general_question,mix,train,synthetic_educational_variant
+INT00235,फ्रेंड का हिंदी अर्थ क्या है,translation,hi,test,synthetic_educational_variant
+INT00058,ఏమిటి సంగతులు,greeting,te,train,synthetic_educational_variant
+INT00333,फॉर लूप उदाहरण के साथ समझाओ,programming,hi,train,synthetic_educational_example
+INT00225,इस वाक्य का गुजराती अर्थ बताओ,translation,hi,train,synthetic_educational_example
+INT00277,આને અંગ્રેજીમાં અનુવાદ કરો,translation,gu,train,synthetic_educational_example
+INT00389,For loop ni example tho cheppu,programming,mix,test,synthetic_educational_example
+INT00474,મને સકારાત્મક સલાહ આપો,motivation,gu,train,synthetic_educational_variant
+INT00168,પરીક્ષાની તૈયારીમાં મદદ કરો,study_help,gu,train,synthetic_educational_variant
+INT00597,Navi language kem shikhvi,general_question,mix,train,synthetic_educational_example
+INT00176,રિવિઝન ટીપ્સ આપો,study_help,gu,train,synthetic_educational_variant
+INT00074,હેલો,greeting,gu,test,synthetic_educational_variant
+INT00274,ફ્રેન્ડનો અર્થ શું થાય,translation,gu,train,synthetic_educational_variant
+INT00215,"How do I say thank you in Telugu, for my project",translation,en,train,synthetic_educational_variant
+INT00364,પાયથોન લિસ્ટ સમજાવો,programming,gu,train,synthetic_educational_variant
+INT00380,પાયથોનમાં CSV કેવી રીતે વાંચવું,programming,gu,train,synthetic_educational_variant
+INT00167,પરીક્ષાની તૈયારીમાં મદદ કરો,study_help,gu,test,synthetic_educational_variant
+INT00374,ફોર લૂપ ઉદાહરણ સાથે સમજાવો,programming,gu,train,synthetic_educational_variant
+INT00465,મારો આત્મવિશ્વાસ વધારવામાં મદદ કરો,motivation,gu,train,synthetic_educational_example
+INT00572,સમય વ્યવસ્થાપન વિશે જણાવો,general_question,gu,train,synthetic_educational_variant
+INT00566,મશીન લર્નિંગ શું છે,general_question,gu,train,synthetic_educational_variant
+INT00104,"Make me a study plan, in simple words",study_help,en,test,synthetic_educational_variant
+INT00586,Machine learning kya hota hai please,general_question,mix,train,synthetic_educational_variant
+INT00082,Hi ela unnava please,greeting,mix,train,synthetic_educational_variant
+INT00297,Mujhe Gujarati translation chahiye,translation,mix,train,synthetic_educational_example
+INT00234,फ्रेंड का हिंदी अर्थ क्या है,translation,hi,train,synthetic_educational_variant
+INT00047,ఎలా ఉన్నావు,greeting,te,test,synthetic_educational_variant
+INT00072,સુપ્રભાત,greeting,gu,train,synthetic_educational_variant
+INT00197,Revision tips cheppu please,study_help,mix,train,synthetic_educational_example
+INT00371,ફ્લાસ્ક રૂટ શું છે,programming,gu,train,synthetic_educational_variant
+INT00301,Explain Python lists,programming,en,train,synthetic_educational_example
+INT00081,Hi ela unnava,greeting,mix,test,synthetic_educational_example
+INT00388,Mera Flask code error de raha hai in simple words,programming,mix,train,synthetic_educational_variant
+INT00128,परीक्षा की तैयारी में मदद करो,study_help,hi,train,synthetic_educational_variant
+INT00550,టైమ్ మేనేజ్‌మెంట్ గురించి చెప్పు,general_question,te,train,synthetic_educational_variant
+INT00471,પરીક્ષાને લઈને તણાવ છે,motivation,gu,train,synthetic_educational_variant
+INT00045,ఎలా ఉన్నావు,greeting,te,test,synthetic_educational_example
+INT00271,થેન્ક યુને ગુજરાતીમાં કેવી રીતે કહીએ,translation,gu,train,synthetic_educational_variant
+INT00353,ఫర్ లూప్ ఉదాహరణతో చెప్పు,programming,te,train,synthetic_educational_example
+INT00368,મારો કોડ ડિબગ કરવામાં મદદ કરો,programming,gu,train,synthetic_educational_variant
+INT00100,Naku hello cheppu in simple words,greeting,mix,train,synthetic_educational_variant
+INT00390,For loop ni example tho cheppu please,programming,mix,test,synthetic_educational_variant
+INT00095,Namaskaram how are you for my project,greeting,mix,train,synthetic_educational_variant
+INT00594,Chatbot ela work chestundi please,general_question,mix,train,synthetic_educational_variant
+INT00345,ఈ కోడ్ డీబగ్ చేయడంలో సహాయం చేయి,programming,te,train,synthetic_educational_example
+INT00221,हैलो का तेलुगु में अनुवाद करो,translation,hi,train,synthetic_educational_example
+INT00160,చదువుకు టైమ్‌టేబుల్ తయారు చేయి,study_help,te,test,synthetic_educational_variant
+INT00577,નવી ભાષા શીખવાની ટીપ્સ આપો,general_question,gu,train,synthetic_educational_example
+INT00349,ఫ్లాస్క్ రూట్ అంటే ఏమిటి,programming,te,train,synthetic_educational_example
+INT00591,Time management tips cheppu for my project,general_question,mix,train,synthetic_educational_variant
+INT00164,મારા માટે અભ્યાસનો પ્લાન બનાવો,study_help,gu,train,synthetic_educational_variant
+INT00007,"Hi there, for my project",greeting,en,test,synthetic_educational_variant
+INT00285,Iska Gujarati meaning batao,translation,mix,train,synthetic_educational_example
+INT00460,మంచి అలవాట్లు ఎలా పెంచుకోవాలి,motivation,te,train,synthetic_educational_variant
+INT00226,इस वाक्य का गुजराती अर्थ बताओ,translation,hi,train,synthetic_educational_variant
+INT00430,मैं परीक्षा को लेकर तनाव में हूँ,motivation,hi,train,synthetic_educational_variant
+INT00593,Chatbot ela work chestundi,general_question,mix,test,synthetic_educational_example
+INT00204,"Translate hello into Hindi, in simple words",translation,en,train,synthetic_educational_variant
+INT00575,ચેટબોટ કેવી રીતે કામ કરે છે,general_question,gu,train,synthetic_educational_variant
+INT00028,आप कैसे हैं,greeting,hi,train,synthetic_educational_variant
+INT00518,"Give me tips for learning a new language, please",general_question,en,train,synthetic_educational_variant
+INT00239,इसे अंग्रेज़ी में अनुवाद करो,translation,hi,test,synthetic_educational_variant
+INT00224,हैलो का तेलुगु में अनुवाद करो,translation,hi,train,synthetic_educational_variant
+INT00096,Namaskaram how are you in simple words,greeting,mix,train,synthetic_educational_variant
+INT00031,सुप्रभात,greeting,hi,train,synthetic_educational_variant
+INT00033,हेलो,greeting,hi,train,synthetic_educational_example
+INT00433,मुझे सकारात्मक सलाह दो,motivation,hi,test,synthetic_educational_example
+INT00090,Kem cho buddy please,greeting,mix,train,synthetic_educational_variant
+INT00559,కొత్త భాష నేర్చుకోవడానికి సూచనలు ఇవ్వు,general_question,te,train,synthetic_educational_variant
+INT00105,Help me prepare for an exam,study_help,en,train,synthetic_educational_example
+INT00143,నాకు స్టడీ ప్లాన్ చేయి,study_help,te,train,synthetic_educational_variant
+INT00229,धन्यवाद को हिंदी से तेलुगु में बदलो,translation,hi,test,synthetic_educational_example
+INT00251,ధన్యవాదాలు తెలుగులో ఎలా చెప్తారు,translation,te,train,synthetic_educational_variant
+INT00282,Hello ni Telugu lo translate chey please,translation,mix,train,synthetic_educational_variant
+INT00026,आप कैसे हैं,greeting,hi,train,synthetic_educational_variant
+INT00115,"Give me revision tips, for my project",study_help,en,train,synthetic_educational_variant

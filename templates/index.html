@@ -1,0 +1,401 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#F8DCEB">
+
+    <title>PolyLingo — Multilingual AI Companion</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+<div class="app-shell">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-mark">P</div>
+            <div>
+                <strong>PolyLingo</strong>
+                <span>LANGUAGE, CONNECTED</span>
+            </div>
+        </div>
+
+        <div class="side-label">WORKSPACE</div>
+
+        <div class="nav-item active">
+            <span>✦</span> AI Conversation
+        </div>
+
+        <section class="history-section" aria-label="Chat history">
+            <div class="history-heading">CHAT HISTORY</div>
+            <div id="chatHistoryList" class="history-list" aria-label="Previous conversations"></div>
+        </section>
+
+        <div class="side-card">
+            <div class="orb">✧</div>
+            <h3>One voice.<br>Many languages.</h3>
+            <p>
+                Explore how NLP can understand everyday language —
+                even when languages mix.
+            </p>
+        </div>
+
+        <div class="sidebar-bottom">
+            <span class="status-dot"></span>
+            AI chat ready
+            <span class="version">v1.0</span>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+
+        <!-- HEADER -->
+        <header class="topbar">
+
+            <div>
+                <div class="eyebrow">MULTILINGUAL NLP PROJECT</div>
+                <h1>Your language, understood.</h1>
+            </div>
+
+            <div class="top-actions">
+                <span class="model-pill">
+                    <span class="status-dot"></span>
+                    Groq multilingual AI
+                </span>
+
+                <button id="clearBtn" class="ghost-btn" title="Clear conversation">
+                    ↻ <span>New chat</span>
+                </button>
+            </div>
+
+        </header>
+
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+
+            <div class="hero-copy">
+
+                <div class="eyebrow light">
+                    MEET YOUR LANGUAGE COMPANION
+                </div>
+
+                <h2>
+                    Think in any language.
+                    <br>
+                    <span>Talk naturally.</span>
+                </h2>
+
+                <p>
+                    Ask about everyday life, study, programming, AI/ML,
+                    and more. Use English, Hindi, Telugu, Gujarati,
+                    or mix languages naturally.
+                </p>
+
+                <div class="hero-tags">
+                    <span>✦ Code-mixed NLP</span>
+                    <span>◉ Multilingual voice</span>
+                    <span>⌁ AI-powered response</span>
+                </div>
+
+            </div>
+
+
+            <div class="hero-art">
+
+                <div class="ring ring-one"></div>
+                <div class="ring ring-two"></div>
+
+                <div class="center-orb">
+                    <span>✦</span>
+                </div>
+
+                <div class="bubble bubble-a">નમસ્તે</div>
+                <div class="bubble bubble-b">నమస్కారం</div>
+                <div class="bubble bubble-c">नमस्ते</div>
+                <div class="bubble bubble-d">Hello!</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- WORKSPACE -->
+        <section class="workspace">
+
+
+            <!-- CHAT PANEL -->
+            <div class="chat-panel">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <span class="live-dot"></span>
+                        <strong>Conversation</strong>
+                        <small>Your conversations are saved in this browser</small>
+                    </div>
+
+                    <span class="sparkle">✧</span>
+
+                </div>
+
+
+                <!-- MESSAGES -->
+                <div id="messages" class="messages">
+
+                    <div class="welcome" id="welcome">
+
+                        <div class="welcome-icon">✦</div>
+
+                        <h3>Hey there! ఎలా ఉన్నావు?</h3>
+
+                        <p>
+                            Send a message in your language.
+                            I’ll try to understand what you need.
+                        </p>
+
+
+                        <div class="prompt-grid">
+
+                            <button class="prompt" data-message="Hi PolyLingo!">
+                                <span>👋</span>
+                                <b>Say hello</b>
+                                <small>Start a conversation</small>
+                            </button>
+
+                            <button class="prompt" data-message="Naku tomorrow exam undi, make a study plan">
+                                <span>📚</span>
+                                <b>Study plan</b>
+                                <small>Try code-mixed input</small>
+                            </button>
+
+                            <button class="prompt" data-message="Give me tips for time management">
+                                <span>⏳</span>
+                                <b>Manage time</b>
+                                <small>Build better habits</small>
+                            </button>
+
+                            <button class="prompt" data-message="I need some motivation">
+                                <span>🌱</span>
+                                <b>Get motivated</b>
+                                <small>A little encouragement</small>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- MESSAGE COMPOSER -->
+                <div class="composer-wrap">
+
+                    <div class="composer">
+
+                        <textarea
+                            id="messageInput"
+                            rows="1"
+                            maxlength="4000"
+                            placeholder="Type in English, తెలుగు, हिन्दी, ગુજરાતી…"
+                        ></textarea>
+
+
+                        <select
+                            id="inputLanguageSelect"
+                            class="speech-language-select"
+                            aria-label="Speech input language"
+                            title="Choose the language you will speak"
+                        >
+                            <option value="en">Speak English</option>
+                            <option value="hi">Speak Hindi</option>
+                            <option value="te">Speak Telugu</option>
+                            <option value="gu">Speak Gujarati</option>
+                        </select>
+
+
+                        <button
+                            id="micBtn"
+                            class="icon-btn"
+                            title="Choose your spoken language, then tap to speak"
+                            aria-label="Use voice input"
+                        >
+                            🎙
+                        </button>
+
+
+                        <button id="sendBtn" class="send-btn">
+                            <span>Send</span>
+                            <b>↑</b>
+                        </button>
+
+                    </div>
+
+
+                    <div class="composer-foot">
+                        <span id="voiceStatus">
+                            Enter to send · Shift + Enter for a new line
+                        </span>
+
+                        <span id="charCount">0 / 4000</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- INSIGHTS PANEL -->
+            <aside class="insights">
+
+                <div class="insight-title">
+
+                    <span>✧</span>
+
+                    <div>
+                        <strong>Language insights</strong>
+                        <small>Live NLP analysis</small>
+                    </div>
+
+                </div>
+
+
+                <!-- DETECTED LANGUAGE -->
+                <div class="metric-card">
+
+                    <div class="metric-label">
+                        DETECTED LANGUAGE
+                    </div>
+
+                    <div id="detectedLanguage" class="metric-value">
+                        — <span class="metric-icon">◎</span>
+                    </div>
+
+                    <div id="languageConfidence" class="metric-note">
+                        Waiting for your message
+                    </div>
+
+                </div>
+
+
+                <!-- PREDICTED INTENT -->
+                <div class="metric-card">
+
+                    <div class="metric-label">
+                        PREDICTED INTENT
+                    </div>
+
+                    <div id="predictedIntent" class="metric-value">
+                        —
+                    </div>
+
+                    <div id="intentConfidence" class="metric-note">
+                        General AI model
+                    </div>
+
+                </div>
+
+
+                <!-- RESPONSE LANGUAGE -->
+                <div class="metric-card">
+
+                    <div class="metric-label">
+                        RESPONSE LANGUAGE
+                    </div>
+
+                    <div id="responseLanguage" class="metric-value">
+                        Auto-detect
+                    </div>
+
+                    <div class="metric-note">
+                        Choose your preferred output
+                    </div>
+
+                    <select id="languageSelect" aria-label="Response language">
+
+                        <option value="auto">Auto-detect</option>
+                        <option value="en">English</option>
+                        <option value="hi">हिन्दी · Hindi</option>
+                        <option value="te">తెలుగు · Telugu</option>
+                        <option value="gu">ગુજરાતી · Gujarati</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- VOICE SETTINGS -->
+                <div class="voice-card">
+
+                    <div class="voice-icon">♫</div>
+
+                    <div>
+                        <strong>Multilingual read-aloud</strong>
+
+                        <p>
+                            Speaks each short sentence as it arrives.
+                            For best results, choose the response language
+                            on the right. Uses language-specific audio
+                            for English, Hindi, Telugu and Gujarati.
+                            If Auto-detect is selected, PolyLingo detects
+                            native-script and common Romanized
+                            Hindi/Telugu/Gujarati; the mic language is
+                            the fallback.
+                        </p>
+                    </div>
+
+                    <label class="toggle">
+                        <input type="checkbox" id="speakToggle" checked>
+                        <span></span>
+                    </label>
+
+                </div>
+
+
+                <!-- TECHNOLOGY -->
+                <div class="tech-note">
+
+                    <strong>Under the hood</strong>
+
+                    <div><span>01</span> Multilingual prompt handling</div>
+                    <div><span>02</span> Groq-hosted language model</div>
+                    <div><span>03</span> Groq Whisper speech recognition</div>
+                    <div><span>04</span> Live text + language-specific audio</div>
+
+                </div>
+
+            </aside>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+            <span>PolyLingo · NLP Mini Project</span>
+            <span>Built with Python, Flask & Groq</span>
+        </footer>
+
+    </main>
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+<script src="{{ url_for('static', filename='js/app.js') }}?v=20261126-history1"></script>
+
+</body>
+</html>
