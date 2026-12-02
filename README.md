@@ -1,4 +1,4 @@
-# PolyLingo — Groq Edition
+# PolyLingo — Multilingual AI chatbot
 
 A Flask-based multilingual AI chat demo for English, Hindi, Telugu, Gujarati, and code-mixed messages. The UI includes browser speech recognition and browser text-to-speech where supported.
 
